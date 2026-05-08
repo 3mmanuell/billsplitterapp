@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493838239678",
+    "project_id": "billsplitterapp-43cad",
+    "storage_bucket": "billsplitterapp-43cad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493838239678:android:d97d0fccda676304e59bef",
+        "android_client_info": {
+          "package_name": "com.example.billsplitterapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZsmXUYG-r5su1fDU8SwSKNfuf35_eTRs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
